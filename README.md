@@ -118,6 +118,8 @@ It is not affiliated with, endorsed by, or officially supported by Team Salvato.
 
 Doki Doki Literature Club! and its associated assets belong to their respective owners.
 
+Helped by ai for a fast and good Ui.
+
 ## SUPPORT & BUG REPORTS
 ------------------------
 Found a bug or have a suggestion?
