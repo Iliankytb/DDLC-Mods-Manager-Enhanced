@@ -1,10 +1,10 @@
 
 
-# DDLC Mods Manager Enhanced
+# Iliankytb Mods Manager
 
 ### Version 1.10 — WebView2 Edition
 
-A modern DDLC mod manager built with Python, HTML, CSS and Microsoft Edge WebView2.
+A modern mod manager built with Python, HTML, CSS and Microsoft Edge WebView2.
 
 =======================================
 
@@ -21,13 +21,13 @@ A modern DDLC mod manager built with Python, HTML, CSS and Microsoft Edge WebVie
 
 Download the latest version here:
 
-[**Download DDLC Mods Manager Enhanced**](https://github.com/Iliankytb/DDLC-Mods-Manager-Enhanced/releases/latest)
+[**Download Iliankytb Mods Manager**](https://github.com/Iliankytb/DDLC-Mods-Manager-Enhanced/releases/latest)
 
 ## REQUIREMENTS
 - Windows 10 or Windows 11.
 - Microsoft Edge WebView2 Runtime.
 - Python 3.10+ (source version only).
-- A legitimate DDLC game installation.
+- A legitimate Supported game installation.
 
 <img width="1366" height="893" alt="image" src="https://github.com/user-attachments/assets/9ad60047-366e-4a0f-901f-17a89700e5b6" />
 
@@ -103,16 +103,15 @@ No. Security scanning is provided as an additional precaution, not a guarantee.
 ----------
 Planned improvements may include:
 
-- Automatic application updates.
-- Improved installation progress and cancellation.
+- More supported game.
+- Custom supported game.
 - More advanced mod conflict detection.
 - Mod metadata and screenshots.
-- Better installation recovery.
 - Additional language support.
 
 ## DISCLAIMER
 --------------
-DDLC Mod Manager Enhanced is an independent community project.
+Iliankytb Mod Manager is an independent community project.
 
 It is not affiliated with, endorsed by, or officially supported by Team Salvato.
 
