@@ -110,7 +110,7 @@ No. Security scanning is provided as an additional precaution, not a guarantee.
 Planned improvements may include:
 
 - More supported game.
-- Custom supported game.
+- Custom support game.
 - More advanced mod conflict detection.
 - Mod metadata and screenshots.
 - Additional language support.
