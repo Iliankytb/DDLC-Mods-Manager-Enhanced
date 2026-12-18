@@ -6,6 +6,8 @@
 
 A modern mod manager built with Python, HTML, CSS and Microsoft Edge WebView2.
 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/dbd59c68-7169-4544-86b0-4272330fc5a6" />
+
 =======================================
 
 ## TABLE OF CONTENTS
@@ -29,7 +31,7 @@ Download the latest version here:
 - Python 3.10+ (source version only).
 - A legitimate Supported game installation.
 
-<img width="1366" height="893" alt="image" src="https://github.com/user-attachments/assets/9ad60047-366e-4a0f-901f-17a89700e5b6" />
+<img width="1366" height="893" alt="image" src="https://github.com/user-attachments/assets/6a0da939-5d88-4804-9856-38702f30e68f" />
 
 ## SECURITY & ANTIVIRUS
 ----------------------
@@ -59,6 +61,8 @@ https://github.com/Iliankytb/DDLC-Mods-Manager-Enhanced/releases
 
 Updates are checked against the official GitHub repository configured in the application.
 
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/e55cb772-ff5a-408d-b6d3-ef33c3666815" />
+
 ## TROUBLESHOOTING
 ------------------
 **The application does not start**
@@ -81,6 +85,8 @@ Updates are checked against the official GitHub repository configured in the app
 - Check your internet connection.
 - Verify that the GitHub repository is accessible.
 - Make sure the latest Release contains a valid VERSION.txt or VERSION.json file.
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/65ce3dca-eab0-4bfe-b4d8-627eea58b53e" />
 
 ## FAQ
 -----
